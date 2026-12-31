@@ -38,13 +38,13 @@ Hi, I’m **Shahd Usama**, a Computer and Communications Engineering student at 
 
 | Project | What I built | Tech Stack |
 | :--- | :--- | :--- |
-| [**NASA Visual Intelligence Platform (NVIP)**](https://github.com/nhahub/NHA-5-021) | Led a five-person team building a platform for NASA data. I worked on the AI tutor, research assistant and lunar mission simulator. | `Python` `Azure` `Semantic search` |
-| [**Telecom Transactions ETL**](https://github.com/shahd49usama/Telecom-ETL-) | Matched subscriber IDs, derived device IDs and loaded a fact table. Routed failed records to error tables. | `SSIS` `T-SQL` `SQL Server` |
-| [**Egypt Weather Pipeline**](https://github.com/shahd49usama/weather-etl-pipeline) | Processed OpenWeatherMap observations through Bronze, Silver and Gold layers for reporting across 10 cities. | `Python` `SQL Server` `Power BI` |
-| [**Sales ETL Pipeline**](https://github.com/shahd49usama/Sales-ETL-Pipeline) | Joined orders, products and customers, rejected invalid IDs and loaded sales totals for a web dashboard. | `Pandas` `SQL Server` `Flask` |
-| [**Hidden Gems Egypt**](https://github.com/shahd49usama/Hidden-Gems-Egypt-project) | Led a team that built three tourism dashboards for visitors, investors and Egypt’s Ministry of Tourism. | `Python` `Power BI` |
-| [**Bank Queue Simulation**](https://github.com/shahd49usama/Bank-Queue-Simulation-system) | Simulated arrivals and service times to study how staffing affects waiting times. | `Python` `AnyLogic` |
-| [**Neon Night Circuit**](https://github.com/shahd49usama/Top-Down-Racing-Game-project) | Implemented two-player controls and connected the game loop to the race view and audio. | `Java` `JavaFX` |
+| [**NASA Visual Intelligence Platform (NVIP)**](https://github.com/nhahub/NHA-5-021) | Led a five-person team building a platform for NASA data. I worked on the AI tutor, research assistant and lunar mission simulator. | `Python`<br>`Azure`<br>`Semantic search` |
+| [**Telecom Transactions ETL**](https://github.com/shahd49usama/Telecom-ETL-) | Matched subscriber IDs, derived device IDs and loaded a fact table. Routed failed records to error tables. | `SSIS`<br>`T‑SQL`<br>`SQL Server` |
+| [**Egypt Weather Pipeline**](https://github.com/shahd49usama/weather-etl-pipeline) | Processed OpenWeatherMap observations through Bronze, Silver and Gold layers for reporting across 10 cities. | `Python`<br>`SQL Server`<br>`Power BI` |
+| [**Sales ETL Pipeline**](https://github.com/shahd49usama/Sales-ETL-Pipeline) | Joined orders, products and customers, rejected invalid IDs and loaded sales totals for a web dashboard. | `Pandas`<br>`SQL Server`<br>`Flask` |
+| [**Hidden Gems Egypt**](https://github.com/shahd49usama/Hidden-Gems-Egypt-project) | Led a team that built three tourism dashboards for visitors, investors and Egypt’s Ministry of Tourism. | `Python`<br>`Power BI` |
+| [**Bank Queue Simulation**](https://github.com/shahd49usama/Bank-Queue-Simulation-system) | Simulated arrivals and service times to study how staffing affects waiting times. | `Python`<br>`AnyLogic` |
+| [**Neon Night Circuit**](https://github.com/shahd49usama/Top-Down-Racing-Game-project) | Implemented two-player controls and connected the game loop to the race view and audio. | `Java`<br>`JavaFX` |
 
 ## 🛠️ Tech Stack & Tools
 
